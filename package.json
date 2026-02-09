@@ -1,0 +1,20 @@
+{
+  "name": "azure-ad-nodejs-auth",
+  "version": "1.0.0",
+  "description": "Node.js Express application with Azure AD (Microsoft Entra ID) authentication",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": ["azure", "azure-ad", "msal", "authentication", "nodejs", "express"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@azure/msal-node": "^2.6.0",
+    "dotenv": "^16.3.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3"
+  }
+}
